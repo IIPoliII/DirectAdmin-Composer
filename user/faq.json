@@ -6,7 +6,7 @@
         },
         {
             "question": "What is Composer for DirectAdmin?",
-            "answer": "Your service provider may not grant SSH access for you because of security reasons. You cannot install Composer by yourself or even running shell command. With Composer for DirectAdmin, you can use Composer in an easy and safe way without CLI."
+            "answer": "Poli Systems GmbH doesn't grant SSH access for security reasons. With Composer for DirectAdmin, you can use Composer in an easy and safe way without CLI."
         }
     ]
 }
